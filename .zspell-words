@@ -1,7 +1,6 @@
 adam
 AMD
 api
-aren
 ascii
 autocomplete
 autocompletion
@@ -38,10 +37,8 @@ dataloader
 ddpm
 denoising
 df
-didn
 DistilBERT
 DL
-doesn
 dropdown
 dtype
 dtypes
@@ -62,7 +59,6 @@ gradienttape
 gridlines
 groupby
 gru
-hasn
 heatmap
 hexbin
 histplot
@@ -77,7 +73,6 @@ initializer
 intellisense
 ipython
 iqr
-isn
 iterm
 jacobian
 jax
@@ -161,7 +156,6 @@ rss
 scikit
 seaborn
 Shaders
-shouldn
 sne
 sobel
 softmax
@@ -199,7 +193,6 @@ undersampling
 upsampling
 uv
 vae
-ve
 vectorizes
 veltzer
 Veltzer
@@ -213,3 +206,5 @@ WithLogits
 xcode
 zmax
 zmin
+github
+gmail

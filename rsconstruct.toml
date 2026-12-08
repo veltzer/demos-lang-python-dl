@@ -22,6 +22,7 @@ src_files = ["README.md"]
 
 [processor.checker.zspell]
 src_dirs = ["src", "notes"]
+src_files = ["README.md"]
 
 # ─── python ──────────────────────────────────────────────────────────────────
 
